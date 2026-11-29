@@ -1,8 +1,8 @@
 # news-image-20261128 — v4 entry
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-17823c?style=flat-square)](https://make.fun/bounty/news-image-20261128)
-[![entry](https://img.shields.io/badge/entry-news--image--20261128-blue?style=flat-square)](https://make.fun/bounty/news-image-20261128)
-[![date](https://img.shields.io/badge/date-Sat%2028%20Nov%202026-red?style=flat-square)](https://make.fun/bounty/news-image-20261128)
+[![make.fun bounty](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/zesty-pika-87/news-image-20261128-v4-entry/rank.svg)](https://make.fun/bounty/news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/zesty-pika-87/news-image-20261128-v4-entry/reward.svg)](https://make.fun/bounty/news-image-20261128)
 
 A one-page newspaper front page for **Saturday, 28 November 2026**: 39 stories,
 13 hand-drawn vector scenes, a numbered world map, a UTC timeline, one data
