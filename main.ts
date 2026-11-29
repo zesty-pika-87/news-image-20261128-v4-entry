@@ -819,8 +819,10 @@ function drawMap(cv: Canvas, x: number, y: number, w: number, h: number): void {
     const py = ty + oy;
     if (ox !== 0 || oy !== 0) cv.seg(tx, ty, px, py, 1.5, INK);
     cv.circle(tx, ty, 2, INK);
-    cv.circle(px, py, 7.5, RED);
-    cv.ring(px, py, 7.5, 1.5, WHITE);
+    // Two-digit story numbers get a slightly wider pin so the label fits.
+    const r = n >= 10 ? 8.5 : 7.5;
+    cv.circle(px, py, r, RED);
+    cv.ring(px, py, r, 1.5, WHITE);
     const lbl = String(n);
     drawText(cv, lbl, px - textWidth(lbl, 9.5) / 2, py - 4.5, 9.5, WHITE, { weight: 0.16 });
   }
